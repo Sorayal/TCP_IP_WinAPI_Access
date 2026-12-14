@@ -19,6 +19,10 @@ using System.Runtime.InteropServices;
 // COM aus zugreifen müssen, sollten Sie das ComVisible-Attribut für diesen Typ auf "True" festlegen.
 [assembly: ComVisible(false)]
 
+// Wird bei GenerateAssemblyInfo=false nicht automatisch erzeugt; das Tool nutzt
+// ausschließlich Windows-APIs (iphlpapi, WMI).
+[assembly: System.Runtime.Versioning.SupportedOSPlatform("windows")]
+
 // Die folgende GUID bestimmt die ID der Typbibliothek, wenn dieses Projekt für COM verfügbar gemacht wird
 [assembly: Guid("cf7594f0-307d-403a-b8e2-407c75ef4c8b")]
 
