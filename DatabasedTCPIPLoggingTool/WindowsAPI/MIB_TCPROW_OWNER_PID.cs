@@ -67,7 +67,7 @@ namespace TCPIPLoggingWinAPI.WindowsAPI
                 string Processname = "";
                 try
                 {
-                    return Process.GetProcessById(Convert.ToInt32(owningPid)).ToString();
+                    return Process.GetProcessById(Convert.ToInt32(owningPid)).ProcessName;
                 }
                 catch
                 {
@@ -82,7 +82,7 @@ namespace TCPIPLoggingWinAPI.WindowsAPI
             {
                 try
                 {
-                    return Services.TransferDirection.GetDirection(State.ToString(),
+                    return Services.TransferDirection.GetDirection(State,
                                                                       Convert.ToInt32(LocalPort),
                                                                       RemoteAddress);
                 }

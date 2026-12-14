@@ -53,7 +53,7 @@ namespace TCPIPLoggingWinAPI.WindowsAPI
                 string Processname = "";
                 try
                 {
-                    return Process.GetProcessById(Convert.ToInt32(owningPid)).ToString();
+                    return Process.GetProcessById(Convert.ToInt32(owningPid)).ProcessName;
                 }
                 catch
                 {
